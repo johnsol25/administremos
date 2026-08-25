@@ -1,0 +1,44 @@
+0 */1 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/ordenes_cerradas.php  >>/home/administremossao/public_html/administremosSao6/cronTab/ordenes_cerradas.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_empleado.php  >>/home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_empleado.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_proveedor.php  >>/home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_proveedor.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_activo.php  >>/home/administremossao/public_html/administremosSao6/cronTab/vencimiento_documentos_activo.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6s/cronTab/listado_novedades_revisiones.php  >>/home/administremossao/public_html/administremosSao6/cronTab/listado_novedades_revisiones.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/vencimiento_equipos.php  >>/home/administremossao/public_html/administremosSao6/cronTab/vencimiento_equipos.log
+59 23 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/PlanMantenimiento.php  >>/home/administremossao/public_html/administremosSao6/cronTab/PlanMantenimiento.log
+*/55 * * * *  php  home/administremossao/public_html/administremosSao6/cronTab/consulta_firestore.php  >>home/administremossao/public_html/administremosSao6/cronTab/consulta_firestore.log
+0  09 * * *  php  home/administremossao/public_html/administremosSao6/cronTab/revisiones_preoperacionales.php  >>home/administremossao/public_html/administremosSao6/cronTab/revisiones_preoperacionales.log
+50 11 * * *  php  home/administremossao/public_html/administremosSao6/cronTab/revisiones_preoperacionales.php  >>home/administremossao/public_html/administremosSao6/cronTab/revisiones_preoperacionales.log
+0  08 * * *  php  home/administremossao/public_html/administremosSao6/cronTab/vencimiento_mantenimiento_preventivos.php  >>home/administremossao/public_html/administremosSao6/cronTab       /vencimiento_mantenimiento_preventivos.log
+#0 */1 * * *  php  /home/administremossao/public_html/administremosSao6/cronTab/confiabilidad_partes.php  >>/home/administremossao/public_html/administremosSao6/cronTab/confiabilidad_partes.log
+55 23 * * 6  php  /home/administremossao/public_html/administremosSao6/cronTab/prog_manto_no_generado.php  >>/home/administremossao/public_html/administremosSao6/cronTab/prog_manto_no_generado.log
+50 23 * * 6  php  /home/administremossao/public_html/administremosSao6/cronTab/lista_tareas_nube.php  >>/home/administremossao/public_html/administremosSao6/cronTab/lista_tareas_nube.log
+45 23 * * 6  php  /home/administremossao/public_html/administremosSao6/cronTab/tareas_solicitadas_activos.php  >>/home/administremossao/public_html/administremosSao6/cronTab/tareas_solicitadas_activos.log
+45 23 * * 2  php  /home/administremossao/public_html/administremosSao5/cronTab/tareas_solicitadas_activos.php  >>/home/administremossao/public_html/administremosSao6/cronTab/tareas_solicitadas_activos.log
+
+55 23 * * 2  php  /home/administremossao/public_html/administremosSao6/cronTab/prog_manto_no_generado.php  >>/home/administremossao/public_html/administremosSao6/cronTab/prog_manto_no_generado.log
+50 23 * * 2  php  /home/administremossao/public_html/administremosSao6/cronTab/lista_tareas_nube.php  >>/home/administremossao/public_html/administremosSao6/cronTab/lista_tareas_nube.log
+59 23 * * 6  php /home/administremossao/public_html/administremosSao6/cronTab/presupuesto_lista_tareas.php >>/home/administremossao/public_html/administremosSao6/cronTab/presupuesto_lista_tareas.log
+#59 23 * * 6  php /home/administremossao/public_html/administremosSao6/cronTab/presupuesto_programa_no_generado.php >>/home/administremossao/public_html/administremosSao6/cronTab/presupuesto_programa_no_generado.log
+0 * * * *  php /home/administremossao/public_html/administremosSao6/cronTab/cantidad_reorden.php >>/home/administremossao/public_html/administremosSao6/cronTab/cantidad_reorden.log
+00 06 * * *  php /home/administremossao/public_html/administremosSao6/cronTab/cronTab/tabla_temp_clasificacion_padrinos.php >>/home/administremossao/public_html/administremosSao6/cronTab/tabla_temp_clasificacion_padrinos.log
+00 12 * * *  php /home/administremossao/public_html/administremosSao6/cronTab/tabla_temp_clasificacion_padrinos.php >>/home/administremossao/public_html/administremosSao6/cronTab/tabla_temp_clasificacion_padrinos.log
+59 23 * * *  php /home/administremossao/public_html/administremosSao6/cronTab/importar_empleados_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_empleados_siesa.log
+1 * * * *  php /home/administremossao/public_html/administremosSao6/cronTab/actualizar_requisiciones_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/actualizar_requisiciones_siesa.log
+1 * * * *  php /home/administremossao/public_html/administremosSao6/cronTab/importar_salidas_almacen_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_salidas_almacen_siesa.log
+0 * * * *  php /home/administremossao/public_html/administremosSao6/cronTab/manto_preventivo_ejecutado_atrasado.php >>/home/administremossao/public_html/administremosSao6/cronTab/manto_preventivo_ejecutado_atrasado.log
+
+50 23 * * *  php /home/administremossao/public_html/administremosSao6/cronTab/seguimientos_cronograma.php >> /home/administremossao/public_html/administremosSao6/cronTab/seguimientos_cronograma.log
+50 23 * * 0 php /home/administremossao/public_html/administremosSao6/cronTab/tareas_preventivas_realizar.php >> /home/administremossao/public_html/administremosSao6/cronTab/tareas_preventivas_realizar.log
+0 7 * * 0 php /home/administremossao/public_html/administremosSao6/cronTab/tareas_preventivas_realizar.php >> /home/administremossao/public_html/administremosSao6/cronTab/tareas_preventivas_realizar.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_inventario_siesa.php  >>/home/administremossao/public_html/administremosSao6/cronTab/importar_inventario_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_movimientos_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_movimientos_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_paises_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_paises_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_departamentos_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_departamentos_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_ciudades_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_ciudades_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_cargos_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_cargos_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_niveles_educativos_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_niveles_educativos_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_grupos_impositivos_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_grupos_impositivos_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_tipos_inventario_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_tipos_inventario_siesa.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_unidades_medida_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_unidades_medida_siesa.log
+00 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/actualizar_varctrl_calculadas.php >>/home/administremossao/public_html/administremosSao6/cronTab/actualizar_varctrl_calculadas.log
+30 23 * * * php /home/administremossao/public_html/administremosSao6/cronTab/importar_proveedores_siesa.php >>/home/administremossao/public_html/administremosSao6/cronTab/importar_proveedores_siesa.log

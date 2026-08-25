@@ -1,0 +1,5 @@
+mysql -u root -p
+DROP DATABASE bdsao6comco_produccion;
+CREATE DATABASE bdsao6comco_produccion;
+
+mysql -u root -p bdsao6comco_produccion --force < C:\Users\ingen\Documents\xammp\htdocs\admon\backup_bdsao6comco_produccion.sql

@@ -1,0 +1,16 @@
+/vendor/
+/node_modules/
+/runtime/
+/web/assets/
+/.env
+*.log
+.DS_Store
+Thumbs.db
+*.sql
+2
+backup**.sql
+
+# Firebase keys
+controllers/*firebase*.json
+controllers/administremos*.json
+controllers/sigmansas*.json
